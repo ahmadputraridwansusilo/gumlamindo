@@ -1,0 +1,262 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - button "G Gumlamindo Co. Export" [ref=e7] [cursor=pointer]:
+        - generic [ref=e9]: G
+        - generic [ref=e10]:
+          - generic [ref=e11]: Gumlamindo
+          - generic [ref=e12]: Co. Export
+      - navigation [ref=e13]:
+        - button "Home" [ref=e14] [cursor=pointer]
+        - button "Products" [ref=e15] [cursor=pointer]
+        - button "About" [ref=e16] [cursor=pointer]
+        - button "Team" [ref=e17] [cursor=pointer]
+        - button "Contact" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - button "🇮🇩 ID" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: 🇮🇩
+          - generic [ref=e22]: ID
+        - button "Request a Quote" [ref=e23] [cursor=pointer]
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e31]:
+        - generic [ref=e34]: Sustainable · Traceable · Premium Grade
+        - heading "The Finest Natural Resins from the Heart of Sumatra" [level=1] [ref=e35]
+        - paragraph [ref=e36]: We connect the world's industries with Indonesia's most precious forest gifts — pure Damar Resin and aromatic Benzoin, harvested sustainably by local artisan tappers.
+        - generic [ref=e37]:
+          - button "Request a Quote" [ref=e38] [cursor=pointer]
+          - button "Explore Products" [ref=e39] [cursor=pointer]
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: 15+
+            - generic [ref=e43]: Years of Export Experience
+          - generic [ref=e44]:
+            - generic [ref=e45]: 30+
+            - generic [ref=e46]: Countries Served
+          - generic [ref=e47]:
+            - generic [ref=e48]: 100%
+            - generic [ref=e49]: Sustainably Sourced
+      - generic [ref=e50]:
+        - generic [ref=e51]: Scroll
+        - img [ref=e52]
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: Our Commodities
+        - heading "Nature's Finest, Refined for Industry" [level=2] [ref=e58]
+        - paragraph [ref=e59]: We specialize in two of Indonesia's most valuable non-timber forest products, each with centuries of global trade history and growing modern applications.
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - generic [ref=e64]: 💎
+            - generic [ref=e65]: Industrial & Cosmetic Grade
+          - generic [ref=e66]:
+            - paragraph [ref=e67]: Cat's Eye Resin · Premium Grade
+            - heading "Damar Mata Kucing" [level=3] [ref=e68]
+            - paragraph [ref=e69]: Sourced exclusively from Shorea javanica trees in the Way Kanan highlands of Lampung. Damar Mata Kucing is prized for its exceptional optical clarity, low acid value, and superior film-forming properties.
+            - button "Key Specifications" [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: Key Specifications
+              - img [ref=e72]
+            - generic [ref=e74]:
+              - paragraph [ref=e75]: Applications
+              - generic [ref=e76]:
+                - generic [ref=e77]: Varnishes & Lacquers
+                - generic [ref=e78]: Printing Inks
+                - generic [ref=e79]: Batik Wax
+                - generic [ref=e80]: Cosmetics & Perfumery
+                - generic [ref=e81]: Food-Grade Glazing Agents
+              - button "Request Sample" [ref=e82] [cursor=pointer]
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e86]: 🌸
+            - generic [ref=e87]: Fragrance & Pharmaceutical Grade
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: Gum Benjamin · Almonds & Sumatra Grade
+            - heading "Benzoin (Kemenyan)" [level=3] [ref=e90]
+            - paragraph [ref=e91]: Harvested from Styrax benzoin and Styrax paralleloneuron trees in the highlands of North Sumatra. Our Benzoin is celebrated worldwide for its rich, warm, balsamic-vanilla aroma and powerful fixative properties.
+            - button "Key Specifications" [ref=e92] [cursor=pointer]:
+              - generic [ref=e93]: Key Specifications
+              - img [ref=e94]
+            - generic [ref=e96]:
+              - paragraph [ref=e97]: Applications
+              - generic [ref=e98]:
+                - generic [ref=e99]: Fine Fragrance & Perfumery
+                - generic [ref=e100]: Incense & Aromatherapy
+                - generic [ref=e101]: Pharmaceutical Excipients
+                - generic [ref=e102]: Traditional Medicine (Jamu)
+                - generic [ref=e103]: Flavor & Fragrance Industry
+              - button "Request Sample" [ref=e104] [cursor=pointer]
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - generic [ref=e108]: ⚗️
+            - generic [ref=e109]: Custom Processing
+          - generic [ref=e110]:
+            - paragraph [ref=e111]: Value-Added · Custom Specifications
+            - heading "Processed Derivatives" [level=3] [ref=e112]
+            - paragraph [ref=e113]: Beyond raw lumps, we offer value-added forms of our resins processed at our facility to meet your exact industrial specifications — reducing your preparation costs and lead times.
+            - button "Available Forms" [ref=e114] [cursor=pointer]:
+              - generic [ref=e115]: Available Forms
+              - img [ref=e116]
+            - generic [ref=e118]:
+              - paragraph [ref=e119]: Industries Served
+              - generic [ref=e120]:
+                - generic [ref=e121]: Adhesives & Sealants
+                - generic [ref=e122]: Electronics Flux
+                - generic [ref=e123]: Artist Materials
+                - generic [ref=e124]: Natural Cosmetics Brands
+                - generic [ref=e125]: Flavour Houses
+              - button "Discuss Requirements" [ref=e126] [cursor=pointer]
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - generic [ref=e131]: Our Story
+          - heading "Rooted in the Forest, Reaching the World" [level=2] [ref=e132]
+          - paragraph [ref=e133]: Founded in the lush highlands of Sumatra, Sumatra Resin Co. is a vertically integrated exporter committed to bringing Indonesia's finest non-timber forest products (NTFPs) to global markets — with full traceability, zero deforestation, and real community impact.
+          - generic [ref=e136]:
+            - generic [ref=e137]: 🌿
+            - paragraph [ref=e138]: Lampung Highland Forest
+            - paragraph [ref=e139]: Krui, Lampung
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - img [ref=e144]
+              - heading "Our Vision" [level=3] [ref=e147]
+            - paragraph [ref=e148]: To be the most trusted global bridge between Indonesia's forest communities and the world's premium industries — from cosmetics to fine fragrance.
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - img [ref=e152]
+              - heading "Our Mission" [level=3] [ref=e154]
+            - paragraph [ref=e155]: To sustainably source, process, and export the highest-grade natural resins while empowering local tappers with fair compensation and preserving the Sumatran forest ecosystem.
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: 🌳
+              - generic [ref=e159]: 500+
+              - generic [ref=e160]: Tapper Families
+            - generic [ref=e161]:
+              - generic [ref=e162]: 🏭
+              - generic [ref=e163]: 2 Sites
+              - generic [ref=e164]: Processing Hubs
+            - generic [ref=e165]:
+              - generic [ref=e166]: 🚢
+              - generic [ref=e167]: 30+
+              - generic [ref=e168]: Export Markets
+      - generic [ref=e169]:
+        - heading "Why Choose Us" [level=3] [ref=e171]
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - img [ref=e175]
+            - heading "Direct Sourcing" [level=4] [ref=e177]
+            - paragraph [ref=e178]: We work directly with 500+ certified tapper families across Lampung and North Sumatra, eliminating middlemen and ensuring premium quality at origin.
+          - generic [ref=e179]:
+            - img [ref=e181]
+            - heading "Certified Quality" [level=4] [ref=e183]
+            - paragraph [ref=e184]: Every batch undergoes rigorous lab testing for purity, moisture content, and contamination — certified to meet international food-grade and cosmetic standards.
+          - generic [ref=e185]:
+            - img [ref=e187]
+            - heading "Sustainability First" [level=4] [ref=e189]
+            - paragraph [ref=e190]: Our harvesting protocols are certified under responsible forest management standards. Zero clearcutting, zero deforestation. Forests stay intact, forever.
+          - generic [ref=e191]:
+            - img [ref=e193]
+            - heading "Reliable Supply Chain" [level=4] [ref=e195]
+            - paragraph [ref=e196]: From our warehouse in Lampung to your port, we handle all export documentation, phytosanitary certificates, and customs clearance seamlessly.
+    - generic [ref=e198]:
+      - generic [ref=e199]:
+        - generic [ref=e200]: Management Team
+        - heading "Expertise Rooted in Forest & Trade" [level=2] [ref=e201]
+        - paragraph [ref=e202]: Our leadership team combines decades of experience in Indonesian commodity exports, forest science, and global B2B trade development.
+      - generic [ref=e203]:
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - generic [ref=e207]: BS
+            - img [ref=e209]
+          - heading "Budi Santoso" [level=4] [ref=e211]
+          - paragraph [ref=e212]: Chief Executive Officer
+          - paragraph [ref=e213]: 20+ years in Indonesian commodity exports. Former Head of Exports at APHI (Indonesian Forest Concessionaires Association). Fluent in Bahasa, English, and Mandarin.
+        - generic [ref=e218]:
+          - generic [ref=e219]:
+            - generic [ref=e221]: SD
+            - img [ref=e223]
+          - heading "Dr. Sari Dewi" [level=4] [ref=e225]
+          - paragraph [ref=e226]: Head of Quality Control
+          - paragraph [ref=e227]: PhD in Forest Product Chemistry from IPB University. Oversees all lab testing protocols, ISO compliance, and product specification development for international buyers.
+        - generic [ref=e232]:
+          - generic [ref=e233]:
+            - generic [ref=e235]: AF
+            - img [ref=e237]
+          - heading "Ahmad Fauzi" [level=4] [ref=e239]
+          - paragraph [ref=e240]: Global Trade & Outreach
+          - paragraph [ref=e241]: Specialist in international trade law and B2B relationship management. Manages buyer acquisition across Europe, Middle East, and North America.
+    - generic [ref=e247]:
+      - generic [ref=e248]:
+        - generic [ref=e249]: Get in Touch
+        - heading "Let's Build Something Together" [level=2] [ref=e250]
+        - paragraph [ref=e251]: Whether you're a first-time buyer or looking to establish a long-term supply agreement, our team is ready to discuss your requirements. We respond to all inquiries within 24 hours.
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - img [ref=e256]
+            - generic [ref=e258]:
+              - paragraph [ref=e259]: Warehouse & Processing Facility
+              - paragraph [ref=e260]: Jl. Raya Industri No. 47, Kawasan Industri Way Kanan Lampung Utara, Lampung 34511 Indonesia
+          - generic [ref=e261]:
+            - img [ref=e263]
+            - generic [ref=e265]:
+              - paragraph [ref=e266]: Export Office
+              - paragraph [ref=e267]: Gedung Trade Center Lt. 5, Unit 507 Jl. Gatot Subroto No. 123, Bandar Lampung Lampung 35141, Indonesia
+          - generic [ref=e268]:
+            - img [ref=e270]
+            - generic [ref=e273]:
+              - paragraph [ref=e274]: Email
+              - paragraph [ref=e275]: exports@sumatraresin.co.id
+          - generic [ref=e276]:
+            - img [ref=e278]
+            - generic [ref=e280]:
+              - paragraph [ref=e281]: Phone / WhatsApp
+              - paragraph [ref=e282]: +62 823-7711-1019
+          - generic [ref=e283]:
+            - img [ref=e285]
+            - generic [ref=e287]:
+              - paragraph [ref=e288]: Business Hours
+              - paragraph [ref=e289]: "Monday – Friday: 08:00 – 17:00 WIB Saturday: 08:00 – 12:00 WIB"
+        - link "Chat on WhatsApp" [ref=e290] [cursor=pointer]:
+          - /url: https://wa.me/6282377111019?text=Hello%2C%20I%20am%20interested%20in%20your%20resin%20products.
+          - img [ref=e291]
+          - text: Chat on WhatsApp
+  - contentinfo [ref=e293]:
+    - generic [ref=e294]:
+      - generic [ref=e295]:
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - generic [ref=e299]: G
+            - generic [ref=e300]:
+              - generic [ref=e301]: Gumlamindo
+              - generic [ref=e302]: Export Division
+          - paragraph [ref=e303]: Premium Natural Resins from the Heart of Sumatra.
+          - paragraph [ref=e304]: Certified Exporter | Phytosanitary Compliant | Sustainably Sourced
+        - generic [ref=e305]:
+          - heading "Quick Links" [level=4] [ref=e306]
+          - list [ref=e307]:
+            - listitem [ref=e308]:
+              - button "Home" [ref=e309] [cursor=pointer]
+            - listitem [ref=e310]:
+              - button "Products" [ref=e311] [cursor=pointer]
+            - listitem [ref=e312]:
+              - button "About" [ref=e313] [cursor=pointer]
+            - listitem [ref=e314]:
+              - button "Team" [ref=e315] [cursor=pointer]
+            - listitem [ref=e316]:
+              - button "Contact" [ref=e317] [cursor=pointer]
+        - generic [ref=e318]:
+          - heading "Products" [level=4] [ref=e319]
+          - list [ref=e320]:
+            - listitem [ref=e321]:
+              - button "Damar Mata Kucing" [ref=e322] [cursor=pointer]
+            - listitem [ref=e323]:
+              - button "Benzoin (Kemenyan)" [ref=e324] [cursor=pointer]
+            - listitem [ref=e325]:
+              - button "Processed Derivatives" [ref=e326] [cursor=pointer]
+      - generic [ref=e327]:
+        - paragraph [ref=e328]: © 2024 Gumlamindo Co. All rights reserved.
+        - generic [ref=e329]:
+          - button "Privacy Policy" [ref=e330] [cursor=pointer]
+          - generic [ref=e331]: ·
+          - button "Terms of Service" [ref=e332] [cursor=pointer]
